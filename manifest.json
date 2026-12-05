@@ -1,0 +1,16 @@
+{
+  "name": "Detailing Mafia Payment",
+  "short_name": "DM Payment",
+  "start_url": "/detaling-mafia-payment-/",
+  "scope": "/detaling-mafia-payment-/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1019/1019607.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
